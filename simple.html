@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grow Orgo - Organic Dairy Store</title>
+</head>
+<body>
+
+    namaskaram
+
+    <!-- Header with Logo -->
+    <header>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" width="200" height="200">
+  <!-- Gradients -->
+  <defs>
+    <linearGradient id="leafGradient" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#66bb6a" />
+      <stop offset="100%" stop-color="#2e7d32" />
+    </linearGradient>
+    <linearGradient id="grainGradient" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d7ccc8" />
+      <stop offset="100%" stop-color="#8d6e63" />
+    </linearGradient>
+  </defs>
+
+  <!-- Emblem Circle -->
+  <circle cx="150" cy="150" r="120" fill="none" stroke="#2e7d32" stroke-width="8" />
+
+  <!-- Stylized Leaf -->
+  <path d="M150 60 C120 120, 180 140, 150 230 C190 190, 210 120, 150 60 Z" fill="url(#leafGradient)" />
+
+  <!-- Grain Shape -->
+  <ellipse cx="150" cy="180" rx="40" ry="60" fill="url(#grainGradient)" stroke="#6d4c41" stroke-width="3" />
+
+  <!-- Brand Name -->
+  <text x="300" y="160" font-family="'Poppins', sans-serif" font-size="72" font-weight="bold" fill="#1b5e20">
+    Grow Orgo
+  </text>
+
+  <!-- Tagline -->
+  <text x="300" y="210" font-family="'Poppins', sans-serif" font-size="28" fill="#5d4037">
+    Nature in Every Grain
+  </text>
+</svg>
+
+g>
+    <!-- Navigation Menu -->
+    <nav>
+        <ul>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <h2>100% Organic Dairy Products</h2>
+        <p>Fresh milk, cheese, butter, and more, straight from nature to your home.</p>
+        <button>Shop Now</button>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products">
+        <h2>Our Products</h2>
+        <div>
+            <img src="images/milk.jpg" alt="Organic Milk" width="150">
+            <h3>Organic Milk</h3>
+            <p>Fresh farm-sourced milk, free from additives.</p>
+        </div>
+        <div>
+            <img src="images/cheese.jpg" alt="Organic Cheese" width="150">
+            <h3>Organic Cheese</h3>
+            <p>Rich, creamy, and naturally aged cheese.</p>
+        </div>
+        <div>
+            <img src="images/butter.jpg" alt="Organic Butter" width="150">
+            <h3>Organic Butter</h3>
+            <p>Pure homemade butter with a natural taste.</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <form action="submit.php" method="POST">
+            <label>Name:</label>
+            <input type="text" name="name" required>
+
+            <label>Email:</label>
+            <input type="email" name="email" required>
+
+            <label>Message:</label>
+            <textarea name="message" required></textarea>
+
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 Grow Orgo. All Rights Reserved.</p>
+    </footer>
+
